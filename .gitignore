@@ -1,0 +1,25 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+
+# Build output
+out/
+target/
+build/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Binaries / installers (don't commit downloaded files)
+*.zip
+*.exe
+*.dmg
+*.iso
+*.tar.gz
+*.tgz

@@ -1,0 +1,18 @@
+Invalid Grade
+Out of range.
+Out of range.
+Invalid Grade
+Invalid Grade
+Invalid Grade
+Out of range.
+Out of range.
+Invalid Grade
+Invalid Grade
+Invalid Grade
+Out of range.
+Out of range.
+Out of range.
+Invalid Grade
+Grade Count: 20
+Invalid Grade Count: 15
+Average Grade: 77.25
